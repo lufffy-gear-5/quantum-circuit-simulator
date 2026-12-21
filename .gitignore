@@ -1,0 +1,5 @@
+build/
+*.o
+*.exe
+src/main
+tests/test_main
